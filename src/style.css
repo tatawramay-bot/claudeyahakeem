@@ -1,0 +1,22 @@
+h1,
+p {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+:root {
+  --color-background-primary: #ffffff;
+  --color-background-secondary: #f8fafc;
+  --color-background-tertiary: #f1f5f9;
+  --color-background-info: #eff6ff;
+  --color-border-tertiary: rgba(0,0,0,0.1);
+  --color-border-secondary: rgba(0,0,0,0.18);
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #64748b;
+  --color-text-info: #1d4ed8;
+  --font-sans: system-ui, sans-serif;
+  --border-radius-md: 6px;
+  --border-radius-lg: 10px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { height: 100vh; overflow: hidden; }
+#root { height: 100vh; }
